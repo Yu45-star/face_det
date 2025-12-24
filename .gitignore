@@ -1,0 +1,44 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Notebooks metadata
+.ipynb_checkpoints/
+
+# Test / coverage caches
+.pytest_cache/
+.cache/
+.coverage*
+htmlcov/
+
+# Project data and outputs (avoid pushing raw assets)
+data/
+img/
+*.csv
+*.tsv
+*.jsonl
+*.pt
+*.pth
+result.jpg
+test_out.jpg
